@@ -1,6 +1,6 @@
 (function(){
   var $=function(s){return document.querySelector(s)}, hour=new Date().getHours(), night=hour<6||hour>=20;
-  if(night){ document.documentElement.classList.add('night'); $('.tall img').src='img/house-night.png'; $('.onroof').src='img/cat-sleep.png'; }
+  if(night){ document.documentElement.classList.add('night'); $('.tall img').src='img/house-night.png'; $('.onroof').src='img/redpanda-sleep.png'; }
   function again(el,c){ el.classList.remove(c); void el.offsetWidth; el.classList.add(c); }
 
   // the egg
@@ -34,6 +34,13 @@
   var buddy=$('#buddy'), face=buddy.querySelector('img'), talk=$('#buddysays'), t1, lines=['Purrrr...','This is where I would sit on your screen.','You scroll, I watch.','Are we going home?'], n=0;
   buddy.addEventListener('click',function(){ talk.textContent=lines[n++%lines.length]; face.src='img/cat-wave.png'; clearTimeout(t1); t1=setTimeout(function(){ talk.textContent=''; face.src='img/cat-sit.png'; },3500); });
   if(night) face.src='img/cat-sleep.png';
+
+  // on a phone: pass the address on to a computer
+  var send=$('#send'), sent=$('#sent'), here='https://deskritter.github.io/';
+  if(navigator.share||navigator.clipboard){ send.hidden=false; send.addEventListener('click',function(){
+    if(navigator.share) navigator.share({title:'Deskritter',text:'A little pet that lives on your screen',url:here}).catch(function(){});
+    else navigator.clipboard.writeText(here).then(function(){ sent.textContent='Copied! Paste it in a message to yourself.'; }).catch(function(){ sent.textContent='On your computer, go to deskritter.github.io'; });
+  }); }
 
   // which version this is
   fetch('latest.txt',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){ var m=/^version=(\d+(?:\.\d+){2,3})/m.exec(t); if(m) $('#version').textContent='Version '+m[1]+'.'; }).catch(function(){});

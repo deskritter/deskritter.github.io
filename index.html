@@ -13,27 +13,21 @@
 <body>
 <header class="sky">
   <span class="cloud c1"></span><span class="cloud c2"></span><span class="sun" aria-hidden="true"></span>
-  <div class="hello">
-    <h1>Deskritter</h1>
-    <p class="big">A little pet that lives on your screen.</p>
-    <p>It climbs your windows, naps on your taskbar and keeps you company while you work.</p>
-    <p class="get"><a class="button" href="Deskritter%20Setup.exe" download>Download for Windows</a><span class="small">Free, about 1 MB. <span id="version"></span></span></p>
-    <p class="phone small">On a phone? Deskritter lives on Windows computers, so open this page on yours.</p>
+  <div class="top">
+    <div class="hello">
+      <h1>Deskritter</h1>
+      <p class="big">A little pet that lives on your screen.</p>
+      <p>It climbs your windows, naps on your taskbar and keeps you company while you work.</p>
+      <p class="get"><a class="button" href="Deskritter%20Setup.exe" download>Download for Windows</a><span class="small">Free. No ads, and no account to make.</span></p>
+      <div class="phone"><p class="small">On a phone? Deskritter lives on Windows computers.</p><button class="send" id="send" type="button" hidden>Send this to my computer</button><p class="small" id="sent" role="status"></p></div>
+    </div>
+    <div class="film"><video src="video/ride.mp4" poster="img/see-ride.png" width="832" height="520" muted loop playsinline controls preload="metadata" aria-label="A pink cat jumps onto a window, rides along when it is moved, and falls off when it closes"></video></div>
   </div>
   <svg class="roof" viewBox="0 0 1100 170" preserveAspectRatio="none" aria-hidden="true"><path d="M880 20h62v90h-62z" fill="#C98A5A" stroke="#A56C42" stroke-width="4"/><path d="M550 6 1094 164H6z" fill="#E8788F" stroke="#C95A73" stroke-width="8" stroke-linejoin="round"/><path d="M420 78h260M290 118h520" stroke="#F4A3B3" stroke-width="7" stroke-linecap="round"/></svg>
-  <img class="onroof" src="img/cat-sit.png" alt="" width="136" height="112">
+  <img class="onroof" src="img/redpanda-sit.png" alt="" width="136" height="112">
 </header>
 
 <main class="house">
-  <section class="floor yellow">
-    <div class="words wide"><h2>See it move</h2><p>This is the real thing, on a pretend desktop.</p></div>
-    <ul class="clips">
-      <li><div class="film"><video src="video/ride.mp4" poster="img/see-ride.png" width="832" height="520" muted loop playsinline controls preload="none" aria-label="A pink cat jumps onto a window, rides along when it is moved, and falls off when it closes"></video></div><p>It sits on your windows and rides along when you move them. Just warn it before you close one.</p></li>
-      <li><div class="film"><video src="video/work.mp4" poster="img/see-work.png" width="832" height="520" muted loop playsinline controls preload="none" aria-label="A pink cat in a chef hat goes to work, leaves a sign behind, and comes home with a promotion"></video></div><p>It goes to work and comes home with news.</p></li>
-      <li><div class="film"><video src="video/juggle.mp4" poster="img/see-juggle.png" width="832" height="520" muted loop playsinline controls preload="none" aria-label="A mint green frog tries to juggle two balls and drops one"></video></div><p>It practices its talent. Some need more practice than others.</p></li>
-    </ul>
-  </section>
-
   <section class="floor pink">
     <div class="words">
       <h2>It starts with an egg</h2>
@@ -65,54 +59,15 @@
   <section class="floor green">
     <div class="words wide"><h2>What you'll do together</h2></div>
     <div class="things">
-      <figure class="tall"><img src="img/house-day.png" alt="A little pink-roofed house with nine pets inside, some napping and some playing"><figcaption>Everyone who isn't out is in the house. Click someone and they come out to play. The pets in there make friends, and now and then they argue about the top bunk.</figcaption></figure>
-      <figure><img class="round" src="img/photo.png" alt="A pink cat, a ghost and a bunny posing for a photo on a hill"><figcaption>Take photos and short clips, and keep them in an album.</figcaption></figure>
-      <ul class="more"><li>Teach tricks</li><li>Play small games</li><li>Decorate rooms</li><li>Dress up</li><li>Dance to your music</li><li>Focus together</li><li>Keep a to-do list</li><li>Get reminders</li><li>Read its diary</li><li>Visit a friend's pet</li></ul>
-      <figure><img src="img/pond.png" alt="A small pond with reeds and a water lily"><figcaption>Go fishing, grow a garden and cook what you find.</figcaption></figure>
+      <figure class="tall"><img src="img/house-day.png" alt="A little pink-roofed house with nine pets inside, some napping and some playing"><figcaption>Build them a house. They make friends in there, and now and then they argue about the top bunk.</figcaption></figure>
+      <figure><img class="round" src="img/photo.png" alt="A pink cat, a ghost and a bunny posing for a photo on a hill"><figcaption>Take photos together. Every month, the best ones go in a scrapbook.</figcaption></figure>
     </div>
-  </section>
-
-  <section class="floor yellow">
-    <div class="words wide"><h2>They can get a job</h2><p>Your pet can go to work once a day. It comes home with coins and a story about its day, gets promoted, and keeps the uniform.</p></div>
-    <ul class="jobs">
-      <li><img src="img/work-baker.png" alt="A pink cat in a chef hat and apron in a bakery" width="840" height="400"><b>Baker</b></li>
-      <li><img src="img/work-mail.png" alt="A penguin with a mail bag in a post office" width="840" height="400"><b>Mail carrier</b></li>
-      <li><img src="img/work-gardener.png" alt="A frog in a straw hat in a park" width="840" height="400"><b>Gardener</b></li>
-      <li><img src="img/work-nurse.png" alt="A bunny in a nurse cap in a toy hospital" width="840" height="400"><b>Nurse</b></li>
-      <li><img src="img/work-firefighter.png" alt="A dog in a fire helmet next to a fire truck" width="840" height="400"><b>Firefighter</b></li>
-      <li><img src="img/work-detective.png" alt="A fox with a monocle in an office" width="840" height="400"><b>Detective</b></li>
+    <ul class="clips two">
+      <li><div class="film"><video src="video/work.mp4" poster="img/see-work.png" width="832" height="520" muted loop playsinline controls preload="none" aria-label="A pink cat in a chef hat goes to work, leaves a sign behind, and comes home with a promotion"></video></div><p>They get jobs, and come home with news.</p></li>
+      <li><div class="film"><video src="video/juggle.mp4" poster="img/see-juggle.png" width="832" height="520" muted loop playsinline controls preload="none" aria-label="A mint green frog tries to juggle two balls and drops one"></video></div><p>They have a talent. Some need more practice than others.</p></li>
     </ul>
-  </section>
-
-  <section class="floor pink">
-    <div class="words wide"><h2>Everyone has a talent</h2><p>Your pet is good at something, and it's up to you to find out what. At first it drops things and sings wrong notes. Give it enough shows and it ends up world-famous.</p></div>
-    <ul class="jobs talents">
-      <li><img src="img/talent-sing.png" alt="A fox singing into a microphone" width="439" height="406"><b>Singing</b></li>
-      <li><img src="img/talent-paint.png" alt="A hamster painting a house on an easel" width="439" height="406"><b>Painting</b></li>
-      <li><img src="img/talent-juggle.png" alt="A frog juggling colored balls" width="439" height="406"><b>Juggling</b></li>
-      <li><img src="img/talent-magic.png" alt="A bunny doing a trick with a top hat" width="439" height="406"><b>Magic</b></li>
-      <li><img src="img/talent-drum.png" alt="A penguin playing two drums" width="439" height="406"><b>Drumming</b></li>
-      <li><img src="img/talent-ball.png" alt="A dog standing on a striped ball" width="439" height="406"><b>Balancing</b></li>
-    </ul>
-  </section>
-
-  <section class="floor blue">
-    <div class="words wide"><h2>Make their clothes</h2><p>Pick a piece, two colors, a pattern and something to go on it. Your pet tries it on as you go, and there are more than 60,000 to find. No drawing needed.</p><p>Made something good? Send a friend the code, and their pet can make one too. There's a new theme every Monday, the same one for everybody.</p></div>
-    <img class="made" src="img/made.png" alt="A cat, a frog, a dog, an owl and a bunny in homemade hats, scarves, bow ties, glasses and capes" width="1200" height="330">
-  </section>
-
-  <section class="floor green">
-    <div class="words wide"><h2>A scrapbook of every month</h2><p>When a month ends, your pet tapes its favorite photos and biggest days into a book. Keep it, or send a page to a friend.</p></div>
-    <ul class="jobs scraps">
-      <li><img src="img/scrap-cover.png" alt="A scrapbook cover for October with a taped-in photo of a pink cat and two friends" width="648" height="648"></li>
-      <li><img src="img/scrap-moments.png" alt="A page of big moments, like finding a starry egg and inventing pizza" width="648" height="648"></li>
-      <li><img src="img/scrap-favorite.png" alt="A page about the pet's favorite day, when it went trick-or-treating" width="648" height="648"></li>
-    </ul>
-  </section>
-
-  <section class="floor blue">
-    <div class="words"><h2>Show them off</h2><p>Make a picture of your pet with its name, its outfit and whatever it's up to in life. Pick a background, bring its friends along, and send it to someone.</p><p>You choose where it goes. Your pet never posts anything by itself.</p></div>
-    <img class="card" src="img/share.png" alt="A picture card of a fox called Rusty wearing a flower crown in a meadow" width="720" height="720">
+    <figure class="wear"><img class="made" src="img/made.png" alt="A cat, a frog, a dog, an owl and a bunny in homemade hats, scarves, bow ties, glasses and capes" width="1200" height="330"><figcaption>Make their clothes, with no drawing needed, and swap them with friends by code.</figcaption></figure>
+    <p class="also"><b>There's more to find:</b> tricks, fishing, a garden, cooking, small games, dancing to your music, visits to a friend's pet, and a to-do list it helps you with.</p>
   </section>
 
   <section class="floor lavender" id="download">
@@ -121,24 +76,29 @@
       <div>
         <ol class="steps">
           <li>Download the setup file and open it.</li>
-          <li>Windows may show a blue box that says it protected your PC, because Deskritter is a small free program it hasn't met before. If you'd like to go on, choose <b>More info</b>, then <b>Run anyway</b>.</li>
+          <li>Windows may show a blue box saying it protected your PC. It does that for small programs it hasn't seen many people use yet. If you'd like to go on, choose <b>More info</b>, then <b>Run anyway</b>.</li>
           <li>Choose <b>Set it up</b>, then pick who's in your egg and give them a name.</li>
         </ol>
-        <p class="get"><a class="button" href="Deskritter%20Setup.exe" download>Download for Windows</a><span class="small">For Windows 10 and 11</span></p>
+        <p class="get"><a class="button" href="Deskritter%20Setup.exe" download>Download for Windows</a><span class="small">For Windows 10 and 11, about 1 MB</span></p>
       </div>
-      <dl>
-        <dt>It shows you around</dt><dd>Nothing to study first. Over your first few days, your pet asks to try one new thing at a time, and you earn coins for each.</dd>
-        <dt>It learns new things</dt><dd>When there's something new, your pet tells you and shows an Update button. It takes one click. Your pet stays just as it was, and then shows you what it learned.</dd>
-        <dt>It keeps to itself</dt><dd>No account and no ads. Your pet, photos and to-do list stay on your computer. It looks here once a day for updates, which you can turn off, and it only checks the weather if you choose a town.</dd>
-        <dt>Your computer won't mind</dt><dd>It hides when you watch something full screen, and it's light enough to leave open all day.</dd>
-        <dt>It moves when you do</dt><dd>Getting a new computer? Pack your pet, its friends, photos and diary into one file and bring them along. It's a good way to keep a spare, too.</dd>
-        <dt>You can tell us things</dt><dd>Found something wrong, or have an idea? <a href="https://github.com/deskritter/deskritter.github.io/issues/new/choose">Tell us on GitHub</a>. You'll need a free account there, and anyone can read what you write.</dd>
-        <dt>Leaving is easy</dt><dd>Remove it from Windows' list of apps. Your pet stays saved in case you want it back.</dd>
-      </dl>
+      <div class="ask">
+        <details open><summary>What does it know about me?</summary><p>There's no account, and your pet, photos and lists stay on your computer. <a href="privacy.html">Here's everything it connects to</a>.</p></details>
+        <details><summary>Will it get in my way?</summary><p>It hides when you watch something full screen. You can pick it up and move it, ask it to stay put, or say goodbye until later.</p></details>
+        <details><summary>How does it get new things?</summary><p>Your pet tells you when there's something new to learn. One click, and it comes right back, just as it was.</p></details>
+        <details><summary>What if I get a new computer?</summary><p>Pack your pet, its friends, photos and diary into one file and bring them along.</p></details>
+        <details><summary>How do I remove it?</summary><p>Remove it from Windows' list of apps. Your pet stays saved in case you want it back.</p></details>
+      </div>
     </div>
   </section>
+
+  <section class="floor yellow about">
+    <div class="words"><h2>Hi from the person who made this</h2>
+      <p>Deskritter started as a little pet for just two people. It kept growing, so now anyone can have one.</p>
+      <p>It's still a small, homemade thing. If something's broken, or there's something you wish it did, please <a href="https://github.com/deskritter/deskritter.github.io/issues/new/choose">tell me on GitHub</a>. You'll need a free account there, and anyone can read what you write.</p></div>
+    <img class="wave" src="img/cat-wave.png" alt="A pink cat waving" width="238" height="196">
+  </section>
 </main>
-<footer><p>Made with care for people who like company.</p></footer>
+<footer><p>Made with care for people who like company.</p><p class="tiny"><a href="privacy.html">Privacy</a> <span id="version"></span></p></footer>
 <button id="buddy" type="button" aria-label="Pet the cat"><span class="bubble" id="buddysays" role="status"></span><img src="img/cat-sit.png" alt="" width="119" height="98"></button>
 <script src="page.js"></script>
 </body>
