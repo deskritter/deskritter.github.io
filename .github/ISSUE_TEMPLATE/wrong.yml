@@ -1,0 +1,24 @@
+name: Something's wrong
+description: Your pet is stuck, missing, or doing something odd.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us! **Anyone can read this page**, so please leave out anything private. That includes pictures: check for names, your town and your to-do list first.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Your own words are perfect. You can drop a picture in here too.
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: What were you doing just before?
+  - type: input
+    id: about
+    attributes:
+      label: Which version?
+      description: Filled in for you if you came from your pet. Otherwise, it's in Settings.

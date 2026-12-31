@@ -25,5 +25,5 @@
   if(night) face.src='img/cat-sleep.png';
 
   // which version this is
-  fetch('latest.txt',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){ var m=/^version=(\d+\.\d+\.\d+)/m.exec(t); if(m) $('#version').textContent='Version '+m[1]+'.'; }).catch(function(){});
+  fetch('latest.txt',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){ var m=/^version=(\d+(?:\.\d+){2,3})/m.exec(t); if(m) $('#version').textContent='Version '+m[1]+'.'; }).catch(function(){});
 })();
