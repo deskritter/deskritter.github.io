@@ -56,6 +56,7 @@ figcaption{margin-top:.7rem;max-width:32em}
 .jobs img{display:block;width:100%;height:auto;border-radius:14px}.jobs b{display:block;margin-top:.45rem}.scraps img{border:5px solid #fff;border-radius:12px}.scraps li:nth-child(odd){transform:rotate(-1.5deg)}.scraps li:nth-child(2){transform:rotate(1.5deg)}.talents{text-align:center}.talents img{border-radius:0;max-width:230px;margin:0 auto}
 
 .clips{grid-column:1/-1;list-style:none;margin:0;padding:.6rem 0 2.4rem;display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2rem}.clips li:first-child{grid-column:1/-1;width:min(100%,720px);justify-self:center}.clips p{margin:.6rem 0 0;font-weight:600}
+.made{grid-column:1/-1;width:100%;height:auto;margin:.6rem 0 2.6rem;border:5px solid #fff;border-radius:16px;box-sizing:border-box}
 .film{position:relative;line-height:0}.film video{width:100%;object-fit:cover;height:auto;aspect-ratio:8/5;border:5px solid #fff;border-radius:16px;background:#D3E4F6}.film button{position:absolute;right:16px;bottom:16px;background:#ffffffe6;color:var(--ink);border-radius:12px;padding:.45em .9em;font-size:.92rem;font-weight:600;line-height:1.4}
 .cols{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2rem 3.4rem;padding-bottom:3rem}
 .steps{margin:0;padding-left:1.3em}.steps li{margin-bottom:.8em;padding-left:.2em}.steps li::marker{color:var(--pink);font-weight:700}
