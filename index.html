@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deskritter: a little pet that lives on your screen</title>
+<meta name="description" content="A free desktop pet for Windows. Hatch an egg, then feed it, teach it tricks and build it a house, right on your screen.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'">
+<meta property="og:title" content="Deskritter"><meta property="og:description" content="A little pet that lives on your screen. Free, for Windows.">
+<meta property="og:image" content="https://deskritter.github.io/img/photo.png"><meta property="og:url" content="https://deskritter.github.io/">
+<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sky">
+  <span class="cloud c1"></span><span class="cloud c2"></span><span class="sun" aria-hidden="true"></span>
+  <div class="hello">
+    <h1>Deskritter</h1>
+    <p class="big">A little pet that lives on your screen.</p>
+    <p>It climbs your windows, naps on your taskbar and keeps you company while you work.</p>
+    <p class="get"><a class="button" href="Deskritter%20Setup.exe" download>Download for Windows</a><span class="small">Free, about 1 MB. <span id="version"></span></span></p>
+    <p class="phone small">On a phone? Deskritter lives on Windows computers, so open this page on yours.</p>
+  </div>
+  <svg class="roof" viewBox="0 0 1100 170" preserveAspectRatio="none" aria-hidden="true"><path d="M880 20h62v90h-62z" fill="#C98A5A" stroke="#A56C42" stroke-width="4"/><path d="M550 6 1094 164H6z" fill="#E8788F" stroke="#C95A73" stroke-width="8" stroke-linejoin="round"/><path d="M420 78h260M290 118h520" stroke="#F4A3B3" stroke-width="7" stroke-linecap="round"/></svg>
+  <img class="onroof" src="img/cat-sit.png" alt="" width="136" height="112">
+</header>
+
+<main class="house">
+  <section class="floor pink">
+    <div class="words">
+      <h2>It starts with an egg</h2>
+      <p>Keep it warm and somebody hatches, with a personality of their own. Shy, greedy, sleepy, clingy or a bit chaotic: you'll find out by living together.</p>
+      <p>Every day they grow a little, until they're all grown up.</p>
+    </div>
+    <div class="nest"><p class="bubble" id="eggsays" role="status">Click me to keep me warm!</p>
+      <button id="egg" type="button" aria-label="Warm the egg"><img src="img/egg.png" alt="An egg" width="238" height="196"></button></div>
+  </section>
+
+  <section class="floor blue">
+    <div class="words wide"><h2>Nine to choose from</h2><p>Adopt as many as sixteen friends. Up to four can be out at once, and the rest live in their own little house.</p></div>
+    <ul class="shelf" id="shelf">
+      <li><button type="button" data-pet="cat"><img src="img/cat-sit.png" alt=""><b>Cat</b></button></li>
+      <li><button type="button" data-pet="bunny"><img src="img/bunny-sit.png" alt=""><b>Bunny</b></button></li>
+      <li><button type="button" data-pet="fox"><img src="img/fox-sit.png" alt=""><b>Fox</b></button></li>
+      <li><button type="button" data-pet="frog"><img src="img/frog-sit.png" alt=""><b>Frog</b></button></li>
+      <li><button type="button" data-pet="ghost"><img src="img/ghost-sit.png" alt=""><b>Ghost</b></button></li>
+      <li><button type="button" data-pet="penguin"><img src="img/penguin-sit.png" alt=""><b>Penguin</b></button></li>
+      <li><button type="button" data-pet="dragon"><img src="img/dragon-sit.png" alt=""><b>Dragon</b></button></li>
+      <li><button type="button" data-pet="dog"><img src="img/dog-sit.png" alt=""><b>Dog</b></button></li>
+      <li><button type="button" data-pet="hamster"><img src="img/hamster-sit.png" alt=""><b>Hamster</b></button></li>
+    </ul>
+  </section>
+
+  <section class="floor green">
+    <div class="words wide"><h2>What you'll do together</h2></div>
+    <div class="things">
+      <figure class="tall"><img src="img/house-day.png" alt="A little pink-roofed house with nine pets inside, some napping and some playing"><figcaption>Everyone who isn't out is in the house. Click someone and they come out to play. The pets in there make friends, and now and then they argue about the top bunk.</figcaption></figure>
+      <figure><img class="round" src="img/photo.png" alt="A pink cat, a ghost and a bunny posing for a photo on a hill"><figcaption>Take photos and short clips, and keep them in an album.</figcaption></figure>
+      <ul class="more"><li>Teach tricks</li><li>Play small games</li><li>Decorate rooms</li><li>Dress up</li><li>Dance to your music</li><li>Focus together</li><li>Keep a to-do list</li><li>Get reminders</li><li>Read its diary</li><li>Visit a friend's pet</li></ul>
+      <figure><img src="img/pond.png" alt="A small pond with reeds and a water lily"><figcaption>Go fishing, grow a garden and cook what you find.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="floor lavender" id="download">
+    <div class="words wide"><h2>Bring one home</h2></div>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li>Download the setup file and open it.</li>
+          <li>Windows may show a blue box that says it protected your PC, because Deskritter is a small free program it hasn't met before. If you'd like to go on, choose <b>More info</b>, then <b>Run anyway</b>.</li>
+          <li>Choose <b>Set it up</b>, and keep your egg warm.</li>
+        </ol>
+        <p class="get"><a class="button" href="Deskritter%20Setup.exe" download>Download for Windows</a><span class="small">For Windows 10 and 11</span></p>
+      </div>
+      <dl>
+        <dt>It learns new things</dt><dd>When there's something new, your pet tells you and shows an Update button. It takes one click, and your pet stays just as it was.</dd>
+        <dt>It keeps to itself</dt><dd>No account and no ads. Your pet, photos and to-do list stay on your computer. It looks here once a day for updates, which you can turn off, and it only checks the weather if you choose a town.</dd>
+        <dt>Your computer won't mind</dt><dd>It hides when you watch something full screen, and it's light enough to leave open all day.</dd>
+        <dt>Leaving is easy</dt><dd>Remove it from Windows' list of apps. Your pet stays saved in case you want it back.</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer><p>Made with care for people who like company.</p></footer>
+<button id="buddy" type="button" aria-label="Pet the cat"><span class="bubble" id="buddysays" role="status"></span><img src="img/cat-sit.png" alt="" width="119" height="98"></button>
+<script src="page.js"></script>
+</body>
+</html>
