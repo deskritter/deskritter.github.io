@@ -34,7 +34,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .words{align-self:center;padding-bottom:2rem;max-width:34em}.wide{grid-column:1/-1;padding-bottom:0}
 .nest{text-align:center;justify-self:center}
 .bubble{display:inline-block;background:#fff;border:2px solid #E7D6DE;border-radius:16px;padding:.4em .95em;font-size:1rem;margin:0}
-#egg{display:block;margin:0 auto}#egg img{width:238px;transform-origin:50% 92%}
+#egg{display:block;margin:0 auto;background:radial-gradient(closest-side at 50% 58%,#fff 35%,#fff0)}#egg img{width:238px;transform-origin:50% 92%}
 #egg:hover img{animation:wobble .5s}.wobble img{animation:wobble .45s}.pop img{animation:pop .5s}
 @keyframes wobble{25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
 @keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.12)}100%{transform:none}}
