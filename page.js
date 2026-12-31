@@ -19,6 +19,17 @@
     b.addEventListener('click',function(){ var same=last===b; hush(); if(same) return; last=b; var s=document.createElement('span'); s.className='bubble'; s.textContent=good[b.dataset.pet]; b.appendChild(s); b.querySelector('img').src='img/'+b.dataset.pet+'-wave.png'; again(b,'hop'); });
   });
 
+  // the clips play while you're looking at them, unless you'd rather things stayed still
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection&&navigator.connection.saveData), films=document.querySelectorAll('.film video');
+  if('IntersectionObserver' in window) films.forEach(function(v){
+    var b=document.createElement('button'), stopped=still; b.type='button'; v.controls=false; v.muted=true; v.parentNode.appendChild(b);
+    function show(){ b.textContent=v.paused?'Play':'Pause'; }
+    function go(){ var p=v.play(); if(p) p.catch(function(){ show(); }); }
+    b.addEventListener('click',function(){ stopped=!v.paused; if(stopped) v.pause(); else go(); });
+    v.addEventListener('play',show); v.addEventListener('pause',show); show();
+    new IntersectionObserver(function(e){ if(!e[e.length-1].isIntersecting) v.pause(); else if(!stopped) go(); },{threshold:.4}).observe(v);
+  });
+
   // the one in the corner, like on your own screen
   var buddy=$('#buddy'), face=buddy.querySelector('img'), talk=$('#buddysays'), t1, lines=['Purrrr...','This is where I would sit on your screen.','You scroll, I watch.','Are we going home?'], n=0;
   buddy.addEventListener('click',function(){ talk.textContent=lines[n++%lines.length]; face.src='img/cat-wave.png'; clearTimeout(t1); t1=setTimeout(function(){ talk.textContent=''; face.src='img/cat-sit.png'; },3500); });
