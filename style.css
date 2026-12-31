@@ -53,7 +53,7 @@ figcaption{margin-top:.7rem;max-width:32em}
 .more{list-style:none;padding:0;margin:0;align-self:center;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1.5rem;font-size:1.1rem;font-weight:600;color:#3F6B3A}
 
 .card{width:100%;max-width:360px;height:auto;justify-self:center;margin-bottom:2.6rem;border-radius:16px;border:6px solid #fff;transform:rotate(2deg)}.jobs{grid-column:1/-1;list-style:none;margin:0;padding:.6rem 0 2.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-.jobs img{display:block;width:100%;height:auto;border-radius:14px}.jobs b{display:block;margin-top:.45rem}
+.jobs img{display:block;width:100%;height:auto;border-radius:14px}.jobs b{display:block;margin-top:.45rem}.talents{text-align:center}.talents img{border-radius:0;max-width:230px;margin:0 auto}
 
 .cols{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2rem 3.4rem;padding-bottom:3rem}
 .steps{margin:0;padding-left:1.3em}.steps li{margin-bottom:.8em;padding-left:.2em}.steps li::marker{color:var(--pink);font-weight:700}
