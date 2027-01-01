@@ -36,10 +36,10 @@
   if(night) face.src='img/cat-sleep.png';
 
   // on a phone: pass the address on to a computer
-  var send=$('#send'), sent=$('#sent'), here='https://deskritter.github.io/';
+  var send=$('#send'), sent=$('#sent'), here='https://deskuddle.com/';
   if(navigator.share||navigator.clipboard){ send.hidden=false; send.addEventListener('click',function(){
     if(navigator.share) navigator.share({title:'Deskuddle',text:'A little pet that lives on your screen',url:here}).catch(function(){});
-    else navigator.clipboard.writeText(here).then(function(){ sent.textContent='Copied! Paste it in a message to yourself.'; }).catch(function(){ sent.textContent='On your computer, go to deskritter.github.io'; });
+    else navigator.clipboard.writeText(here).then(function(){ sent.textContent='Copied! Paste it in a message to yourself.'; }).catch(function(){ sent.textContent='On your computer, go to deskuddle.com'; });
   }); }
 
   // which version this is
