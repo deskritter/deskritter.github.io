@@ -88,3 +88,10 @@ footer{background:#8FC97D;text-align:center;padding:2.6rem 20px 3rem;margin:0}fo
 .stats table{margin:1.5rem auto;border-collapse:collapse}.stats caption{font-weight:700;padding:.3em}.stats td{padding:.35em 1.2em;border-top:1px solid var(--wall)}.stats td+td{text-align:right;font-weight:700}
 .have{margin:1.4rem 0 0;padding:.9rem 1.1rem;background:#ffffffb0;border-radius:14px;font-size:.98rem}
 .small a{color:inherit;text-underline-offset:.15em}
+.peach{background:#FFE9DA}.green{padding-bottom:2.6rem}
+.can{grid-column:1/-1;list-style:none;margin:.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem 2rem}
+.can h3,.rest h3{margin:.8rem 0 .2rem;font-size:1.15rem;line-height:1.25}.can p{margin:0}
+.rest{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem 2rem;margin:2.4rem 0 2.6rem;padding-top:1.2rem;border-top:3px solid #F3CDB4}
+.rest ul{list-style:none;margin:0;padding:0}.rest li{padding:.12rem 0}
+@media(max-width:860px){.can,.rest{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.can{grid-template-columns:1fr}.rest{gap:1rem 1.2rem}}
