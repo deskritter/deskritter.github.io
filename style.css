@@ -86,3 +86,5 @@ footer{background:#8FC97D;text-align:center;padding:2.6rem 20px 3rem;margin:0}fo
 .stats{text-align:center}.stats img{margin:0 auto}.stats h1{font-size:2rem;margin-bottom:.6em}
 .count{font:700 clamp(4rem,20vw,7rem)/1 ui-rounded,"Arial Rounded MT Bold","Segoe UI",system-ui,sans-serif;color:var(--pink);margin:.1em 0 0}
 .stats table{margin:1.5rem auto;border-collapse:collapse}.stats caption{font-weight:700;padding:.3em}.stats td{padding:.35em 1.2em;border-top:1px solid var(--wall)}.stats td+td{text-align:right;font-weight:700}
+.have{margin:1.4rem 0 0;padding:.9rem 1.1rem;background:#ffffffb0;border-radius:14px;font-size:.98rem}
+.small a{color:inherit;text-underline-offset:.15em}
